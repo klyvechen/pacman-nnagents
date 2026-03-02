@@ -1,0 +1,2 @@
+# This directory stores trained model weights (.pth files)
+# Example: model_latest.pth, model_best.pth
