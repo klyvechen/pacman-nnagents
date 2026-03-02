@@ -213,7 +213,7 @@ Copyright (c) 2017, UC Berkeley
 All rights reserved.
 ```
 
-本專案改作為分散式強化學習研究用途。
+本專案使用gemini以及openclaw協作完成，作為分散式強化學習研究用途。
 
 ---
 
